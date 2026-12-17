@@ -1,5 +1,6 @@
 #include <iostream>
 
+// Печатает приветствие с переводом строки.
 int main() {
-    std::cout << "Hello" << std::endl;
+    std::cout << "Hello\n";
 }
