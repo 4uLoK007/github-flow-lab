@@ -4,4 +4,4 @@
 Соберите hello.cpp компилятором C++ и запустите программу.
 
 ## Сборка
-g++ hello.cpp
+g++ hello.cpp -o hello
